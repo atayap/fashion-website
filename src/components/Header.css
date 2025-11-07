@@ -1,0 +1,106 @@
+/* src/components/Header.css */
+.header {
+  background-color: #bd6332;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 20px;
+}
+
+.logo a {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #422819;
+  letter-spacing: 2px;
+}
+
+/* Desktop Navigation */
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav a {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 500;
+  color: #422819;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #2a1a10;
+}
+
+/* Hamburger Menu - Hidden di Desktop */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: #422819;
+  transition: all 0.3s ease;
+}
+
+/* Mobile Navigation */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex; /* Tampilkan hamburger di mobile */
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #bd6332;
+    flex-direction: column;
+    gap: 0;
+    padding: 1rem 0;
+    transform: translateY(-100%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav a {
+    padding: 1rem 2rem;
+    border-bottom: 1px solid rgba(66, 40, 25, 0.1);
+    width: 100%;
+  }
+
+  .nav a:last-child {
+    border-bottom: none;
+  }
+
+  /* Hamburger Animation */
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+  }
+}

@@ -1,0 +1,79 @@
+/* src/pages/About.css */
+.about {
+  padding: 2rem 0;
+  min-height: calc(100vh - 140px);
+}
+
+.about-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 4rem;
+  font-weight: bold;
+  color: #422819;
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+  line-height: 1.1;
+  text-align: left;
+}
+
+/* Container untuk teks dan gambar */
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* Bagian teks - tanpa background putih */
+.about-text {
+  line-height: 1.8;
+}
+
+.about-text p {
+  margin-bottom: 1.5rem;
+  color: #422819;
+  font-size: 1.1rem;
+  font-family: 'Raleway', sans-serif;
+}
+
+/* Bagian gambar - ukuran 500x800px (portrait) */
+.about-image {
+  background: #e8ccab;
+  height: 600px; /* Tinggi lebih besar untuk aspect ratio 500x800 */
+  border: 1px solid #422819;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #422819;
+  font-size: 1.2rem;
+  font-family: 'Raleway', sans-serif;
+  overflow: hidden; /* Untuk crop gambar yang tidak sesuai ratio */
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .about-content {
+    gap: 2rem;
+  }
+  
+  .about-image {
+    height: 500px; /* Sedikit lebih pendek di tablet */
+  }
+}
+
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+  
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .about-image {
+    height: 400px; /* Lebih pendek di mobile */
+    order: -1;
+  }
+}

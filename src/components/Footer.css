@@ -1,0 +1,60 @@
+/* src/components/Footer.css */
+.footer {
+  background-color: #bd6332;
+  color: #422819;
+  padding: 2rem 0;
+  margin-top: auto;
+}
+
+.footer .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.footer-links a {
+  color: #422819;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  font-family: 'Raleway', sans-serif;
+}
+
+.footer-links a:hover {
+  color: #2a1a10;
+}
+
+.footer-copyright {
+  color: #422819;
+  font-size: 0.9rem;
+  font-family: 'Raleway', sans-serif;
+}
+
+/* Mobile - Sembunyikan footer kecuali FAQ & Terms */
+@media (max-width: 768px) {
+  .footer {
+    padding: 1rem 0;
+  }
+
+  .footer-links {
+    /* Hanya tampilkan FAQ & Terms */
+    gap: 1.5rem;
+  }
+
+  /* Sembunyikan ABOUT & CONTACT di footer mobile */
+  .footer-links a[href*="/about"],
+  .footer-links a[href*="/contact"] {
+    display: none;
+  }
+
+  /* Sembunyikan copyright di mobile */
+  .footer-copyright {
+    display: none;
+  }
+}

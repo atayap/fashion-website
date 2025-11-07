@@ -1,0 +1,338 @@
+/* src/pages/Home.css */
+.home {
+  min-height: calc(100vh - 140px);
+}
+
+/* Hero Section - Background default (#e8ccab) */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-height: 60vh; /* Kurangi tinggi hero */
+  padding: 2rem 0;
+}
+
+.hero-content {
+  padding: 2rem;
+  text-align: left;
+}
+
+.hero-content h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 4rem;
+  font-weight: bold;
+  color: #422819;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+  line-height: 1.1;
+}
+
+.hero-content h1:first-child {
+  margin-bottom: 0.5rem;
+}
+
+.shop-now-btn {
+  display: inline-block;
+  background-color: #bd6332;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #422819;
+}
+
+.shop-now-btn:hover {
+  background-color: #a55225;
+  transform: translateY(-2px);
+}
+
+.hero-image {
+  background: #d4b996;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: #422819;
+  font-size: 1.2rem;
+  font-family: 'Raleway', sans-serif;
+}
+
+/* Search Container */
+.home-search {
+  margin-top: 1rem;
+  max-width: 400px;
+}
+
+.search-container {
+  position: relative;
+  width: 100%;
+}
+
+.home-search .search-input {
+  padding: 0.75rem 1rem;
+  padding-right: 80px;
+  border: 1px solid #422819;
+  border-radius: 25px;
+  font-size: 1rem;
+  width: 100%;
+  background: #e8ccab;
+  font-family: 'Raleway', sans-serif;
+  color: #422819;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.home-search .search-input::placeholder {
+  color: #422819;
+  font-family: 'Raleway', sans-serif;
+}
+
+.home-search .search-input:focus {
+  border-color: #bd6332;
+}
+
+.filters-text {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Raleway', sans-serif;
+  color: #422819;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  user-select: none;
+}
+
+.filters-text:hover {
+  color: #bd6332;
+}
+
+.filters-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border: 1px solid #422819;
+  border-radius: 8px;
+  padding: 0.5rem 0;
+  min-width: 150px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  margin-top: 0.5rem;
+}
+
+.filter-option {
+  padding: 0.5rem 1rem;
+  font-family: 'Raleway', sans-serif;
+  color: #422819;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.filter-option:hover {
+  background-color: #f5f5f5;
+}
+
+/* Products Section - Background #d4b996 */
+.home-products {
+  background-color: #d4b996; /* Warna background products */
+  padding: 3rem 0;
+  margin-top: 2rem;
+}
+
+.products-section {
+  text-align: center;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    min-height: auto;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-image {
+    height: 250px;
+    margin-top: 2rem;
+  }
+  
+  .home-search {
+    max-width: 100%;
+  }
+  
+  .products-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+/* Products Section - Background #d4b996 */
+.home-products {
+  background-color: #d4b996;
+  padding: 3rem 0;
+  margin-top: 2rem;
+}
+
+.products-section {
+  text-align: center;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 kolom tetap */
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 kolom di tablet */
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    min-height: auto;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-image {
+    height: 250px;
+    margin-top: 2rem;
+  }
+  
+  .home-search {
+    max-width: 100%;
+  }
+  
+  .products-grid {
+    grid-template-columns: 1fr; /* 1 kolom di mobile */
+    gap: 1.5rem;
+  }
+}
+
+/* src/pages/Home.css */
+/* ... kode sebelumnya tetap ... */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-height: 70vh; /* Tinggi sedikit lebih besar untuk gambar portrait */
+  padding: 2rem 0;
+  gap: 2rem; /* Beri jarak antara teks dan gambar */
+}
+
+.hero-image {
+  background: #d4b996;
+  height: 500px; /* Tinggi lebih besar untuk gambar portrait */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: #422819;
+  font-size: 1.2rem;
+  font-family: 'Raleway', sans-serif;
+  overflow: hidden; /* Untuk crop gambar yang tidak sesuai ratio */
+  border: 1px solid #422819;
+}
+
+/* Products Section */
+.home-products {
+  background-color: #d4b996;
+  padding: 3rem 0;
+  margin-top: 2rem;
+}
+
+.products-section {
+  text-align: center;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    min-height: auto;
+    gap: 1rem;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-image {
+    height: 400px; /* Sedikit lebih pendek di mobile */
+    margin-top: 1rem;
+  }
+  
+  .home-search {
+    max-width: 100%;
+  }
+  
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+/* src/pages/Home.css */
+/* ... kode sebelumnya tetap ... */
+
+.hero-content h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 4rem; /* Tetap 4rem */
+  font-weight: bold;
+  color: #422819;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+  line-height: 1.1;
+}
+
+/* Responsive untuk home juga */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.5rem; /* Konsisten di mobile */
+  }
+}

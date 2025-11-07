@@ -1,0 +1,180 @@
+/* src/pages/Contact.css */
+.contact {
+  padding: 2rem 0;
+  min-height: calc(100vh - 140px);
+}
+
+.contact-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 4rem;
+  font-weight: bold;
+  color: #422819;
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+  line-height: 1.1;
+  text-align: left;
+}
+
+/* Container untuk form - FULL WIDTH */
+.contact-form-container {
+  width: 100%; /* FULL WIDTH seperti search di Shop */
+  max-width: 100%;
+}
+
+/* Form container */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%; /* FULL WIDTH */
+}
+
+/* Input Name dan Email - FULL WIDTH */
+.form-input {
+  padding: 0.75rem 1rem;
+  border: 1px solid #422819;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-family: 'Raleway', sans-serif;
+  color: #422819;
+  background: #e8ccab;
+  outline: none;
+  transition: border-color 0.3s ease;
+  width: 73%; /* FULL WIDTH */
+  box-sizing: border-box;
+}
+
+.form-input::placeholder {
+  color: #422819;
+  font-family: 'Raleway', sans-serif;
+}
+
+.form-input:focus {
+  border-color: #bd6332;
+}
+
+/* Container untuk Message dan Gambar - BERDAMPINGAN */
+.message-with-image {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Message lebih lebar, gambar lebih kecil */
+  gap: 1.5rem;
+  align-items: start;
+  width: 100%; /* FULL WIDTH */
+}
+
+/* Textarea Message */
+.form-textarea {
+  padding: 0.75rem 1rem;
+  border: 1px solid #422819;
+  border-radius: 15px;
+  font-size: 1rem;
+  font-family: 'Raleway', sans-serif;
+  color: #422819;
+  background: #e8ccab;
+  outline: none;
+  transition: border-color 0.3s ease;
+  resize: vertical;
+  min-height: 150px;
+  width: 100%; /* FULL WIDTH dalam container */
+  box-sizing: border-box;
+}
+
+.form-textarea::placeholder {
+  color: #422819;
+  font-family: 'Raleway', sans-serif;
+}
+
+.form-textarea:focus {
+  border-color: #bd6332;
+}
+
+/* Gambar telepon di samping Message */
+.contact-image {
+  height: 220px; /* Tinggi menyesuaikan textarea */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: none;
+  width: 60%; /* Full width dalam container */
+}
+
+.contact-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* Tombol SEND */
+.send-btn {
+  background-color: #bd6332;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.send-btn:hover {
+  background-color: #a55225;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-title {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+  
+  /* Di mobile, tetap pertahankan layout message & gambar berdampingan */
+  .message-with-image {
+    grid-template-columns: 1fr auto; /* Message dan gambar tetap berdampingan */
+    gap: 1rem;
+    align-items: start;
+  }
+  
+  .form-input {
+    width: 100%; /* Di mobile, input jadi full width */
+  }
+  
+  .form-textarea {
+    min-height: 120px; /* Sesuaikan tinggi di mobile */
+    width: 100%; /* Pastikan full width dalam container */
+  }
+  
+  .contact-image {
+    height: 100px; /* Lebih kecil di mobile */
+    width: 80px;   /* Lebih sempit di mobile */
+  }
+  
+  .send-btn {
+    align-self: center;
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+/* Untuk screen yang sangat kecil (misal < 400px) */
+@media (max-width: 400px) {
+  .message-with-image {
+    grid-template-columns: 1fr; /* Stack hanya di screen sangat kecil */
+    gap: 1rem;
+  }
+  
+  .contact-image {
+    justify-self: center; /* Tengah di screen sangat kecil */
+    width: 100px;
+    height: 100px;
+  }
+}
