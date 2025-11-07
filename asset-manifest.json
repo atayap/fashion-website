@@ -1,17 +1,19 @@
 {
   "files": {
     "main.css": "/fashion-website/static/css/main.33bef375.css",
-    "main.js": "/fashion-website/static/js/main.1703a194.js",
+    "main.js": "/fashion-website/static/js/main.0baf11c4.js",
     "static/js/453.019ce8f1.chunk.js": "/fashion-website/static/js/453.019ce8f1.chunk.js",
     "static/media/fashion-collection.png": "/fashion-website/static/media/fashion-collection.a1c449cfdf178ba44b6d.png",
+    "static/media/about-us.png": "/fashion-website/static/media/about-us.25afd96512c9ec4ab116.png",
+    "static/media/telp.png": "/fashion-website/static/media/telp.fddf2d0878efbfd9b6ff.png",
     "static/media/t-shirt.png": "/fashion-website/static/media/t-shirt.6822c116c3351c76dedf.png",
     "index.html": "/fashion-website/index.html",
     "main.33bef375.css.map": "/fashion-website/static/css/main.33bef375.css.map",
-    "main.1703a194.js.map": "/fashion-website/static/js/main.1703a194.js.map",
+    "main.0baf11c4.js.map": "/fashion-website/static/js/main.0baf11c4.js.map",
     "453.019ce8f1.chunk.js.map": "/fashion-website/static/js/453.019ce8f1.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.33bef375.css",
-    "static/js/main.1703a194.js"
+    "static/js/main.0baf11c4.js"
   ]
 }
