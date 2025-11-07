@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/fashion-website/static/css/main.33bef375.css",
-    "main.js": "/fashion-website/static/js/main.8f2be0c8.js",
+    "main.js": "/fashion-website/static/js/main.17e8076d.js",
     "static/js/453.019ce8f1.chunk.js": "/fashion-website/static/js/453.019ce8f1.chunk.js",
     "static/media/fashion-collection.png": "/fashion-website/static/media/fashion-collection.a1c449cfdf178ba44b6d.png",
     "index.html": "/fashion-website/index.html",
     "main.33bef375.css.map": "/fashion-website/static/css/main.33bef375.css.map",
-    "main.8f2be0c8.js.map": "/fashion-website/static/js/main.8f2be0c8.js.map",
+    "main.17e8076d.js.map": "/fashion-website/static/js/main.17e8076d.js.map",
     "453.019ce8f1.chunk.js.map": "/fashion-website/static/js/453.019ce8f1.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.33bef375.css",
-    "static/js/main.8f2be0c8.js"
+    "static/js/main.17e8076d.js"
   ]
 }
