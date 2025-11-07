@@ -4,6 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import ProductCard from '../components/ProductCard';
 import { products } from '../data/products';
 import './Home.css';
+import home from './hero/fashion-collection.png'
 
 const Home = () => {
   const [search, setSearch] = useState('');
@@ -76,7 +77,7 @@ const Home = () => {
           </div>
           <div className="hero-image">
             <img 
-                src="/images/hero/fashion-collection.png" 
+                src={home} 
                 alt="New Fashion Collection" 
                 style={{ 
                     width: '100%', 
