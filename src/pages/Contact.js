@@ -1,6 +1,7 @@
 // src/pages/Contact.js
 import React, { useState } from 'react';
 import './Contact.css';
+import telp from './contact/telp.png';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -76,7 +77,7 @@ const Contact = () => {
               {/* Gambar telepon di samping Message */}
               <div className="contact-image">
                 <img 
-                  src="/images/contact/telp.png" 
+                  src={telp} 
                   alt="Contact Phone" 
                 />
               </div>

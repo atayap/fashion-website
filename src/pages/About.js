@@ -1,6 +1,7 @@
 // src/pages/About.js
 import React from 'react';
 import './About.css';
+import about from './about/about-us.png'
 
 const About = () => {
   return (
@@ -41,7 +42,7 @@ const About = () => {
           {/* Bagian gambar (kanan) - ukuran 500x800px */}
           <div className="about-image">
             <img 
-              src="/images/about/about-us.png" 
+              src={about} 
               alt="About Us" 
               style={{
                 width: '100%',
